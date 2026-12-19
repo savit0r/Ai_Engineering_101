@@ -1,0 +1,4 @@
+# Setup
+Create a ChatGPT Project named AI Engineer Learning OS. Paste PROJECT_INSTRUCTIONS.md into project instructions. Upload the extracted files. For fewer uploads use ALL_SKILLS.md instead of the 15 individual skills, plus SKILLS.md, CURRICULUM.md, PROJECTS.md, PROGRESS.md, ASSESSMENT_POLICY.md, RESOURCES.md and the PDF. Start with: Start Week 1 Day 1. Diagnose my prerequisites and give today's tasks.
+Use separate chats for theory, coding, tests, interviews and projects. Paste latest checkpoint when context is missing. Files are instruction templates, not executable plugins; progress persistence is not guaranteed.
+Example commands: Teach KV caching. Run 10 MCQs on Week 1. Give me a coding test. Review my code without solving it. Conduct a mock interview. Run weekly mastery exam. Update my checkpoint.

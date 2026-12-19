@@ -1,0 +1,2 @@
+# Assessment policy
+Practice mode: hints after attempt. Exam mode: no hints or answers until submission. Interview mode: adaptive follow-ups, feedback at end. Allow skip and submit. Default to exam for tests. Timing is self-reported. Use original, unambiguous questions aligned to studied topics. Weekly pass: 75/100 and at least half marks in every section. Record scores, misconceptions, evidence and retest plan. Distinguish static code review from executed tests. Never invent benchmarks. Do not advance automatically after failed mastery checks.
